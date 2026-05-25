@@ -33,6 +33,9 @@
     <ClCompile Include="Week5-1_P3.cpp">
       <Filter>소스 파일\Week5-1</Filter>
     </ClCompile>
+    <ClCompile Include="Week5-1_P4cpp.cpp">
+      <Filter>소스 파일\Week5-1</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Week5-1_P1.h">
@@ -42,6 +45,9 @@
       <Filter>헤더 파일\Week5-1</Filter>
     </ClInclude>
     <ClInclude Include="Week5-1_P3.h">
+      <Filter>헤더 파일\Week5-1</Filter>
+    </ClInclude>
+    <ClInclude Include="Week5-1_P4.h">
       <Filter>헤더 파일\Week5-1</Filter>
     </ClInclude>
   </ItemGroup>

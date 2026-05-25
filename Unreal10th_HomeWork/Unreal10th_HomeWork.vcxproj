@@ -127,11 +127,13 @@
     <ClCompile Include="Week5-1_P1.cpp" />
     <ClCompile Include="Week5-1_P2.cpp" />
     <ClCompile Include="Week5-1_P3.cpp" />
+    <ClCompile Include="Week5-1_P4cpp.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Week5-1_P1.h" />
     <ClInclude Include="Week5-1_P2.h" />
     <ClInclude Include="Week5-1_P3.h" />
+    <ClInclude Include="Week5-1_P4.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

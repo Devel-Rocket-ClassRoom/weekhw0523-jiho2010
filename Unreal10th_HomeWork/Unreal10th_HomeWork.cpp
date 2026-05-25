@@ -8,6 +8,7 @@
 #include "Week5-1_P1.h"
 #include "Week5-1_P2.h"
 #include "Week5-1_P3.h"
+#include "Week5-1_P4.h"
 
 using namespace std;
 
@@ -20,7 +21,8 @@ int main()
     
 	//Homework02_Run();
 	//Homework03_Run();
-	Homework04_Run();
+	//Homework04_Run();
+	Homework05_Run();
 
 }
 

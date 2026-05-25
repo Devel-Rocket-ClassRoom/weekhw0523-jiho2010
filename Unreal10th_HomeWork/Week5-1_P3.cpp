@@ -7,6 +7,7 @@ using namespace std;
 void Homework04_Run()
 {
 	srand(time(0));
+	printf("4. 도둑 잡기 만들기\n\n");
 	int P_Money = 0, B_Money = 0, P_Select = 0, C = 0, N = 0, W = 0;
 	printf("시작 금액 10000원이 지급 됩니다.\n+10000\n\n");
 	P_Money += 10000;
